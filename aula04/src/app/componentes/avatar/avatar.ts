@@ -6,4 +6,9 @@ import { Component } from '@angular/core';
   styleUrl: './avatar.css',
   templateUrl: './avatar.html',
 })
-export class Avatar {}
+export class Avatar {
+logout() {
+throw new Error('Method not implemented.');
+}
+localNome: any;
+}

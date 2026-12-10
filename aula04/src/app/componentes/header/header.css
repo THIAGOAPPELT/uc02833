@@ -5,6 +5,7 @@ header {
   display: flex; /**inicia o conteiner Flex*/
   align-items: center; /**centraliza no centro*/
  justify-content: space-around;
+/*padding: 0 20px;*/
 }
  
 .nav {
